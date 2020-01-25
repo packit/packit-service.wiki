@@ -13,7 +13,7 @@ A GitHub app and a CLI tool that helps you integrate your upstream project into 
    - Do the tests pass on the built package?
 
  - Automatize release process for fedora packages
-   - syncing upstream to downstream
+   - syncing upstream to downstream (e.g. [automaticaly created PR in Pagure-distgit](https://src.fedoraproject.org/rpms/python-ogr/pull-request/156))
    - build in fedora
 
  - more to come....
