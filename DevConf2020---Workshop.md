@@ -16,8 +16,12 @@
 ## Installation of the app
 
 1. https://github.com/apps/packit-as-a-service
+[[/img/packit-as-aservice-github-app.png]]
 2. -> install / configure
+[[/img/install-packit-as-a-service.png]]
 3. choose the repo(s)
+[[img/select-repositories-for-installation.png]]
+[[img/packit-as-a-service-configuration.png]]
 
 ## Whitelist
 - Username matching FAS account whitelisted automatically.
