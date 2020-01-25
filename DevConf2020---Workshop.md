@@ -1,5 +1,7 @@
 # Workshop
 
+![](https://github.com/packit-service/packit/raw/master/design/export/logo-extended.svg)
+
 ## What is packit?
 
 A GitHub app and a CLI tool that helps you integrate your upstream project into Fedora OS and CentOS Stream.
