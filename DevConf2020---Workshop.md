@@ -27,6 +27,8 @@
 - Username matching FAS account whitelisted automatically.
 - New issue in [packit-service/notifications](https://github.com/packit-service/notifications/issues) repository with manual whitelisting.
 
+[[/img/whitelist-approval-issue.png]]
+
 ## Packit configuration
 - https://packit.dev/docs/configuration/
 - currently, no config => no packit-service action
