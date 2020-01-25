@@ -1,10 +1,10 @@
 # Workshop
 
-What is packit?
+## What is packit?
 
 A GitHub app and a CLI tool that helps you integrate your upstream project into Fedora OS and CentOS Stream.
 
-What can you do with it?
+## What can you do with it?
 
  - Validate changes on your PR
    - Can it be built in a distribution (fedora)
@@ -16,7 +16,7 @@ What can you do with it?
 
  - more to come....
 
-How can we do it?
+## How can we do it?
 
  - packit tool - CLI
  - Github Application - Packit-as-a-Service
