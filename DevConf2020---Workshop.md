@@ -30,7 +30,7 @@
 
 ### Examples:
 
-- dummy package:
+- dummy package (https://github.com/packit-service/hello-world):
 ```yaml
 specfile_path: hello.spec
 upstream_package_name: hello
@@ -56,7 +56,7 @@ jobs:
   metadata:
     dist-git-branch: fedora-all
 ```
-- Simple python package:
+- Simple python package (https://github.com/packit-service/ogr):
 ```yaml
 specfile_path: python-ogr.spec
 upstream_package_name: ogr
@@ -87,7 +87,7 @@ jobs:
     targets: fedora-all
 ```
 
-- Python package using setuptools-scm for versioning
+- Python package using setuptools-scm for versioning (https://github.com/packit-service/packit)
 ```yaml
 specfile_path: packit.spec
 synced_files:
@@ -127,7 +127,41 @@ jobs:
     - fedora-stable # on rawhide we have problems with the new marshmallow
 ```
 
+- custom actions (https://github.com/psss/tmt):
+```yaml
+specfile_path: tmt.spec
+synced_files:
+    - tmt.spec
+
+upstream_project_name: tmt
+downstream_package_name: tmt
+
+current_version_command: ["make", "packit-version"]
+
+actions:
+  create-archive:
+  - make packit-tarball
+  - make packit-path
+
+jobs:
+- job: copr_build
+  trigger: pull_request
+  metadata:
+    targets:
+      - fedora-all
+
+- job: tests
+  trigger: pull_request
+  metadata:
+    targets:
+    - fedora-all
+```
+
 # Local SRPM
+
+- clone the repository
+- add the packit configuration file
+- run `packit srpm` (works also for various refs)
 
 ```
 $ packit srpm --help
@@ -148,6 +182,7 @@ Options:
   -h, --help           Show this message and exit.
 ```
 
+- You can add also URL as an argument:
 ```
 $ packit srpm https://github.com/packit-service/ogr
 Packit 0.8.1.dev36+g5856e95 is being used.
@@ -164,3 +199,8 @@ Input directory is a downstream repository.
 SRPM is /tmp/python-ogr-0.9.1.dev20+g8f89fe2-1.fc31.src.rpm
 SRPM: /tmp/python-ogr-0.9.1.dev20+g8f89fe2-1.fc31.src.rpm
 ```
+
+## Status from CLI
+
+- Check the status of the package in various places:
+
