@@ -40,8 +40,8 @@ A GitHub app and a CLI tool that helps you integrate your upstream project into 
 
 - Your project hosted on GitHub.
     - You need to have or create a specfile. (Ask Jirka if you need some help.)
-- Fork of the [packit-service-testing-organisation/ogr](https://github.com/packit-service-testing-organisation/ogr) project. (The final working version can be found on [packit-service/ogr](https://github.com/packit-service/ogr).)
     - Or a fork of your favourite project.
+- Fork of the [packit-service-testing-organisation/ogr](https://github.com/packit-service-testing-organisation/ogr) project. (The final working version can be found on [packit-service/ogr](https://github.com/packit-service/ogr).)
 - Fork of the [packit-service/hello-world](https://github.com/packit-service/hello-world/) for very simple project.
 
 ## Installation of the app
