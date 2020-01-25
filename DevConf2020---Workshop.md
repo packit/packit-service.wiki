@@ -1,7 +1,5 @@
 # Workshop
 
-## https://github.com/packit-service/packit-service/wiki/DevConf2020---Workshop
-
 ![](https://github.com/packit-service/packit/raw/master/design/export/logo-extended.svg)
 
 ## What is packit?
@@ -14,9 +12,9 @@ A GitHub app and a CLI tool that helps you integrate your upstream project into 
    - Can it be built in a distribution (fedora)
    - Do the tests pass on the built package?
 
- - Automatize release process for fedora packages
-   - syncing upstream to downstream (e.g. [automaticaly created PR in Pagure-distgit](https://src.fedoraproject.org/rpms/python-ogr/pull-request/156))
-   - build in fedora
+ - Automate the release process for Fedora packages
+   - sync upstream releases to downstream (e.g. [automatically create a PR in Pagure-distgit](https://src.fedoraproject.org/rpms/python-ogr/pull-request/156))
+   - build in Fedora
 
  - more to come....
 
@@ -25,10 +23,10 @@ A GitHub app and a CLI tool that helps you integrate your upstream project into 
  - packit tool - CLI
  - Github Application - Packit-as-a-Service
 
-## What package can use packit?
+## What packages can use packit?
 
- - Specfile in upstream or source git
- - custom commands/actions for creating archive, patches, ...
+ - packages which have an RPM spec file
+ - custom commands/actions for creating archive, getting versions, patches, ...
 
 # And now more practically
 
@@ -36,7 +34,7 @@ A GitHub app and a CLI tool that helps you integrate your upstream project into 
 
 - GitHub account
 - the device with Internet access (..;)distgit
-- You need Fedora account with signed [Fedora Project Contributor Agreement](https://fedoraproject.org/wiki/Legal:Fedora_Project_Contributor_Agreement).
+- you need a Fedora account with signed [Fedora Project Contributor Agreement](https://fedoraproject.org/wiki/Legal:Fedora_Project_Contributor_Agreement).
 
 ## Choice of the project
 
