@@ -1,5 +1,7 @@
 # Workshop
 
+## https://github.com/packit-service/packit-service/wiki/DevConf2020---Workshop
+
 ![](https://github.com/packit-service/packit/raw/master/design/export/logo-extended.svg)
 
 ## What is packit?
