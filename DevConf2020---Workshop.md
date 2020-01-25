@@ -208,3 +208,41 @@ SRPM: /tmp/python-ogr-0.9.1.dev20+g8f89fe2-1.fc31.src.rpm
 
 - Check the status of the package in various places:
 
+```
+$ packit status https://src.fedoraproject.org/rpms/packit
+Packit 0.8.1.dev36+g5856e95 is being used.
+Input is a URL to a git repo: https://src.fedoraproject.org/rpms/packit
+WARNING  'upstream_project_name' configuration key was renamed to 'upstream_package_name', please update your configuration file
+Input directory is a downstream repository.
+ERROR    Failed when getting Copr builds: There is no config file: /home/flachman/.config/copr
+
+No downstream PRs found.
+
+Dist-git versions:
+f30: 0.8.1
+master: 0.7.1
+f29: 0.7.1
+f31: 0.8.1
+
+Upstream releases:
+0.8.1
+0.8.0
+0.7.1
+0.7.0
+0.6.1
+
+Latest Bodhi updates:
+Update                 Karma  status
+-------------------  -------  --------
+packit-0.8.1-1.fc30        2  testing
+packit-0.8.1-1.fc31        3  stable
+packit-0.7.1-1.fc30        1  stable
+
+Latest Koji builds:
+fc31: packit-0.8.1-1.fc31
+fc30: packit-0.8.1-1.fc30
+fc29: packit-0.6.1-1.fc29
+fc32: packit-0.7.1-1.fc32
+
+No Copr builds found.
+```
